@@ -22,7 +22,7 @@ Authors@R: c(
 Description: A package for simulating the effect of far UVC interventions on infectious
     disease outbreaks.
 License: MIT + file LICENSE
-URL: https://github.com/mrc-ide/helios, https://mrc-ide.github.io/helios/
+URL: https://github.com/petal-code/helios, https://petal-code.github.io/helios/
 Encoding: UTF-8
 LazyData: true
 Suggests:

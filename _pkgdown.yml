@@ -1,4 +1,4 @@
-url: https://mrc-ide.github.io/helios/
+url: https://petal-code.github.io/helios/
 template:
   bootstrap: 5
   math-rendering: mathjax  # add this line to use MathJax for equations
