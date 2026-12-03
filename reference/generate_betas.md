@@ -5,7 +5,7 @@ beta_school, beta_workplace, and beta_leisure given user-defined ratios.
 The function also calculates the total beta value and returns the
 proportion of the total corresponding to each setting. The beta values
 are key inputs in the parameters_list as generated using the
-[`get_parameters()`](https://mrc-ide.github.io/helios/reference/get_parameters.md)
+[`get_parameters()`](https://petal-code.github.io/helios/reference/get_parameters.md)
 function. The function returns a dataframe containing the beta values
 and their proportions of the total betas.
 
@@ -48,4 +48,4 @@ generate_betas(
 ## See also
 
 Other miscellaneous:
-[`timestep_to_day()`](https://mrc-ide.github.io/helios/reference/timestep_to_day.md)
+[`timestep_to_day()`](https://petal-code.github.io/helios/reference/timestep_to_day.md)

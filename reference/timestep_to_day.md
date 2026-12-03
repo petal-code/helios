@@ -30,4 +30,4 @@ An integer giving the simulation day for timestep `t`.
 ## See also
 
 Other miscellaneous:
-[`generate_betas()`](https://mrc-ide.github.io/helios/reference/generate_betas.md)
+[`generate_betas()`](https://petal-code.github.io/helios/reference/generate_betas.md)

@@ -1,7 +1,7 @@
 # Wells-Riley delta-eACH required to hit a target efficacy
 
 Inverse of
-[`delta_to_efficacy()`](https://mrc-ide.github.io/helios/reference/delta_to_efficacy.md).
+[`delta_to_efficacy()`](https://petal-code.github.io/helios/reference/delta_to_efficacy.md).
 Given a desired efficacy at a hypothetical location with a specified
 baseline ACH and air volume per person, returns the delta-eACH the
 intervention needs to add to produce that efficacy. Useful for
@@ -10,7 +10,7 @@ efficacy" (e.g. to compare against main-branch runs).
 
 Default values for W-R parameters match those used by the live pipeline
 (see Wells-Riley parameters in
-[`get_parameters()`](https://mrc-ide.github.io/helios/reference/get_parameters.md)).
+[`get_parameters()`](https://petal-code.github.io/helios/reference/get_parameters.md)).
 
 Note: because efficacy is nonlinear in baseline ACH, applying this delta
 to a population of locations with varying baseline ACH will produce a
@@ -76,17 +76,17 @@ efficacy_to_delta(
 
 The required delta-eACH (1/hour), suitable for use as the return value
 of a constant-delta `delta_function` in
-[`make_intervention()`](https://mrc-ide.github.io/helios/reference/make_intervention.md).
+[`make_intervention()`](https://petal-code.github.io/helios/reference/make_intervention.md).
 
 ## See also
 
 Other intervention:
-[`calculate_efficacy_from_ach()`](https://mrc-ide.github.io/helios/reference/calculate_efficacy_from_ach.md),
-[`delta_to_efficacy()`](https://mrc-ide.github.io/helios/reference/delta_to_efficacy.md),
-[`generate_intervention_data()`](https://mrc-ide.github.io/helios/reference/generate_intervention_data.md),
-[`generate_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_intervention_switches.md),
-[`generate_joint_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_joint_intervention_switches.md),
-[`generate_setting_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_setting_intervention_switches.md),
-[`make_intervention()`](https://mrc-ide.github.io/helios/reference/make_intervention.md),
-[`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md),
-[`uv_to_delta()`](https://mrc-ide.github.io/helios/reference/uv_to_delta.md)
+[`calculate_efficacy_from_ach()`](https://petal-code.github.io/helios/reference/calculate_efficacy_from_ach.md),
+[`delta_to_efficacy()`](https://petal-code.github.io/helios/reference/delta_to_efficacy.md),
+[`generate_intervention_data()`](https://petal-code.github.io/helios/reference/generate_intervention_data.md),
+[`generate_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_intervention_switches.md),
+[`generate_joint_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_joint_intervention_switches.md),
+[`generate_setting_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_setting_intervention_switches.md),
+[`make_intervention()`](https://petal-code.github.io/helios/reference/make_intervention.md),
+[`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md),
+[`uv_to_delta()`](https://petal-code.github.io/helios/reference/uv_to_delta.md)

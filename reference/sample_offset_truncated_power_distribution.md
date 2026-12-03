@@ -35,4 +35,4 @@ sample_offset_truncated_power_distribution(
 ## See also
 
 Other sampling:
-[`sample_negbinom()`](https://mrc-ide.github.io/helios/reference/sample_negbinom.md)
+[`sample_negbinom()`](https://petal-code.github.io/helios/reference/sample_negbinom.md)

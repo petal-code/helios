@@ -23,4 +23,4 @@ run_simulations_from_table(parameters_table, output_type = "simulations")
 ## See also
 
 Other model:
-[`run_simulation()`](https://mrc-ide.github.io/helios/reference/run_simulation.md)
+[`run_simulation()`](https://petal-code.github.io/helios/reference/run_simulation.md)

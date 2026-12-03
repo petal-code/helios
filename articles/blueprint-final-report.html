@@ -55,7 +55,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/mrc-ide/helios/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/petal-code/helios/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -73,7 +73,7 @@
             
             <h4 data-toc-skip class="date">September 2024</h4>
       
-      <small class="dont-index">Source: <a href="https://github.com/mrc-ide/helios/blob/main/vignettes/articles/blueprint-final-report.Rmd" class="external-link"><code>vignettes/articles/blueprint-final-report.Rmd</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/petal-code/helios/blob/main/vignettes/articles/blueprint-final-report.Rmd" class="external-link"><code>vignettes/articles/blueprint-final-report.Rmd</code></a></small>
       <div class="d-none name"><code>blueprint-final-report.Rmd</code></div>
     </div>
 
@@ -83,7 +83,7 @@
 <div class="section level2">
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
-<p>In our <a href="https://mrc-ide.github.io/helios/articles/blueprint.html">initial report</a> we introduced <code>helios</code>: an individual-based modelling framework for exploring the impact that far UVC installation could have on the transmission of respiratory infections. In a <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html">follow-up report</a>, we presented updates to that framework and a series of analyses evaluating the impact that the installation of far UVC in non-household settings could have on the burden of endemic respiratory pathogens. In this final report, we present updates to the framework made since the last report, and a series of analyses evaluating the impact that installation of far UVC in non-household settings could have on the burden of both epidemic and endemic respiratory pathogens.</p>
+<p>In our <a href="https://mrc-ide.github.io/helios/articles/blueprint.html" class="external-link">initial report</a> we introduced <code>helios</code>: an individual-based modelling framework for exploring the impact that far UVC installation could have on the transmission of respiratory infections. In a <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html" class="external-link">follow-up report</a>, we presented updates to that framework and a series of analyses evaluating the impact that the installation of far UVC in non-household settings could have on the burden of endemic respiratory pathogens. In this final report, we present updates to the framework made since the last report, and a series of analyses evaluating the impact that installation of far UVC in non-household settings could have on the burden of both epidemic and endemic respiratory pathogens.</p>
 </div>
 <div class="section level2" number="1">
 <h2 id="changes">
@@ -110,7 +110,7 @@
 <span class="header-section-number">2.1</span> Explicitly representing the physical size of each location<a class="anchor" aria-label="anchor" href="#square-footage"></a>
 </h3>
 <p>Previously, the modelling framework used the number of individuals occupying the location as a proxy for the physical size of the location. This approach makes the implicit and unrealistic assumption that all Setting Types (i.e. schools, workplaces, leisure settings and households) have the same occupant density.</p>
-<p>In response to this, we have updated the modelling framework to include occupant densities specific to each Setting Type, with these occupant densities selected to match those used for the calculation of transmission riskiness variation described in the <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html">previous</a> report, which were:</p>
+<p>In response to this, we have updated the modelling framework to include occupant densities specific to each Setting Type, with these occupant densities selected to match those used for the calculation of transmission riskiness variation described in the <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html" class="external-link">previous</a> report, which were:</p>
 <ul>
 <li><p><strong>Households:</strong> 20m<sup>2</sup> per person (5 people per 100m<sup>2</sup>, per ANSI/ASHRA Standard 62.1 Table 6.1)</p></li>
 <li><p><strong>Workplace:</strong> 10m<sup>2</sup> per person (10 people per 100m<sup>2</sup>)</p></li>
@@ -123,7 +123,7 @@
 <h3 id="riskiness-targeting">
 <span class="header-section-number">2.2</span> Targeting far UVC to locations based on riskiness<a class="anchor" aria-label="anchor" href="#riskiness-targeting"></a>
 </h3>
-<p>In a <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html">previous report</a>, we incorporated variation in riskiness between Locations belonging to the same Setting Type. This variation was estimated using empirical data on variation in ventilation rates and integrating this with a transient Wells-Riley equation. Previously, assigning far UVC to individual locations was either done randomly or targeted to the largest settings (by number of people they contain). In this update to the model, we have enabled targeting of far UVC to locations based on their riskiness.</p>
+<p>In a <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html" class="external-link">previous report</a>, we incorporated variation in riskiness between Locations belonging to the same Setting Type. This variation was estimated using empirical data on variation in ventilation rates and integrating this with a transient Wells-Riley equation. Previously, assigning far UVC to individual locations was either done randomly or targeted to the largest settings (by number of people they contain). In this update to the model, we have enabled targeting of far UVC to locations based on their riskiness.</p>
 <p>As a reminder, here is what the distribution of riskiness across locations of the same Setting-Type looks like in our modelling framework Together, these imply an approximate “riskiness ratio” (the difference in riskiness between the 5th percentile risky and 95th percentile risky) of 2.5x for Households, 5.5x for Leisure locations, 4.75x for Schools and 6.35x for Workplaces:</p>
 
 <div class="figure">

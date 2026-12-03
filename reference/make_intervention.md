@@ -2,7 +2,7 @@
 
 Defines a single intervention that can be installed into one or more
 settings via
-[`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md).
+[`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md).
 The intervention's effect on per-location ventilation is encoded by
 `delta_function`, which returns the extra equivalent ACH (eACH) the
 intervention adds to each covered location. The function can either
@@ -72,18 +72,18 @@ make_intervention(
 
 A named list with the seven fields above, used as the intervention
 object used by
-[`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md)
+[`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md)
 and the downstream pipeline.
 
 ## See also
 
 Other intervention:
-[`calculate_efficacy_from_ach()`](https://mrc-ide.github.io/helios/reference/calculate_efficacy_from_ach.md),
-[`delta_to_efficacy()`](https://mrc-ide.github.io/helios/reference/delta_to_efficacy.md),
-[`efficacy_to_delta()`](https://mrc-ide.github.io/helios/reference/efficacy_to_delta.md),
-[`generate_intervention_data()`](https://mrc-ide.github.io/helios/reference/generate_intervention_data.md),
-[`generate_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_intervention_switches.md),
-[`generate_joint_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_joint_intervention_switches.md),
-[`generate_setting_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_setting_intervention_switches.md),
-[`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md),
-[`uv_to_delta()`](https://mrc-ide.github.io/helios/reference/uv_to_delta.md)
+[`calculate_efficacy_from_ach()`](https://petal-code.github.io/helios/reference/calculate_efficacy_from_ach.md),
+[`delta_to_efficacy()`](https://petal-code.github.io/helios/reference/delta_to_efficacy.md),
+[`efficacy_to_delta()`](https://petal-code.github.io/helios/reference/efficacy_to_delta.md),
+[`generate_intervention_data()`](https://petal-code.github.io/helios/reference/generate_intervention_data.md),
+[`generate_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_intervention_switches.md),
+[`generate_joint_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_joint_intervention_switches.md),
+[`generate_setting_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_setting_intervention_switches.md),
+[`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md),
+[`uv_to_delta()`](https://petal-code.github.io/helios/reference/uv_to_delta.md)

@@ -31,7 +31,7 @@ run_beta_sweep(
 - model_params:
 
   A parameters list from
-  [`get_parameters()`](https://mrc-ide.github.io/helios/reference/get_parameters.md)
+  [`get_parameters()`](https://petal-code.github.io/helios/reference/get_parameters.md)
   (e.g. `get_parameters(archetype = "flu")` or a fully custom
   `get_parameters(overrides = list(duration_exposed = ..., ...))`).
   Supplies natural history (`duration_exposed`, `duration_infectious`,
@@ -98,9 +98,9 @@ A list with:
 ## See also
 
 Other calibration:
-[`generate_beta_sweep_plot()`](https://mrc-ide.github.io/helios/reference/generate_beta_sweep_plot.md),
-[`generate_time_varying_beta_vectors()`](https://mrc-ide.github.io/helios/reference/generate_time_varying_beta_vectors.md),
-[`get_R0_from_attack_rate()`](https://mrc-ide.github.io/helios/reference/get_R0_from_attack_rate.md),
-[`get_beta_from_R0_finalsize()`](https://mrc-ide.github.io/helios/reference/get_beta_from_R0_finalsize.md),
-[`get_sweep_result_from_source()`](https://mrc-ide.github.io/helios/reference/get_sweep_result_from_source.md),
-[`run_one_sweep_replicate()`](https://mrc-ide.github.io/helios/reference/run_one_sweep_replicate.md)
+[`generate_beta_sweep_plot()`](https://petal-code.github.io/helios/reference/generate_beta_sweep_plot.md),
+[`generate_time_varying_beta_vectors()`](https://petal-code.github.io/helios/reference/generate_time_varying_beta_vectors.md),
+[`get_R0_from_attack_rate()`](https://petal-code.github.io/helios/reference/get_R0_from_attack_rate.md),
+[`get_beta_from_R0_finalsize()`](https://petal-code.github.io/helios/reference/get_beta_from_R0_finalsize.md),
+[`get_sweep_result_from_source()`](https://petal-code.github.io/helios/reference/get_sweep_result_from_source.md),
+[`run_one_sweep_replicate()`](https://petal-code.github.io/helios/reference/run_one_sweep_replicate.md)

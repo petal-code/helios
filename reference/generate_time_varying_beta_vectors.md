@@ -5,7 +5,7 @@ fraction split, this function derives the corresponding time-varying
 beta values for all settings. Setting-specific betas are scaled relative
 to beta_community using the transmission fraction ratios, producing five
 vectors ready to pass into
-[`get_parameters()`](https://mrc-ide.github.io/helios/reference/get_parameters.md).
+[`get_parameters()`](https://petal-code.github.io/helios/reference/get_parameters.md).
 
 ## Usage
 
@@ -28,7 +28,7 @@ generate_time_varying_beta_vectors(
   Numeric vector, the time-varying community beta (one value per
   simulated day). Typically the `beta_community` column from the table
   returned by
-  [`get_beta_from_R0_finalsize()`](https://mrc-ide.github.io/helios/reference/get_beta_from_R0_finalsize.md).
+  [`get_beta_from_R0_finalsize()`](https://petal-code.github.io/helios/reference/get_beta_from_R0_finalsize.md).
 
 ## Value
 
@@ -42,9 +42,9 @@ identical to `beta_workplace`. Ready to pass directly into
 ## See also
 
 Other calibration:
-[`generate_beta_sweep_plot()`](https://mrc-ide.github.io/helios/reference/generate_beta_sweep_plot.md),
-[`get_R0_from_attack_rate()`](https://mrc-ide.github.io/helios/reference/get_R0_from_attack_rate.md),
-[`get_beta_from_R0_finalsize()`](https://mrc-ide.github.io/helios/reference/get_beta_from_R0_finalsize.md),
-[`get_sweep_result_from_source()`](https://mrc-ide.github.io/helios/reference/get_sweep_result_from_source.md),
-[`run_beta_sweep()`](https://mrc-ide.github.io/helios/reference/run_beta_sweep.md),
-[`run_one_sweep_replicate()`](https://mrc-ide.github.io/helios/reference/run_one_sweep_replicate.md)
+[`generate_beta_sweep_plot()`](https://petal-code.github.io/helios/reference/generate_beta_sweep_plot.md),
+[`get_R0_from_attack_rate()`](https://petal-code.github.io/helios/reference/get_R0_from_attack_rate.md),
+[`get_beta_from_R0_finalsize()`](https://petal-code.github.io/helios/reference/get_beta_from_R0_finalsize.md),
+[`get_sweep_result_from_source()`](https://petal-code.github.io/helios/reference/get_sweep_result_from_source.md),
+[`run_beta_sweep()`](https://petal-code.github.io/helios/reference/run_beta_sweep.md),
+[`run_one_sweep_replicate()`](https://petal-code.github.io/helios/reference/run_one_sweep_replicate.md)

@@ -16,7 +16,7 @@ You can install the development version of `helios` from GitHub using:
 
 ``` r
 
-devtools::install_github("mrc-ide/helios")
+devtools::install_github("petal-code/helios")
 ```
 
 `helios` depends on the development version of the `individual` package
@@ -30,27 +30,28 @@ devtools::install_github("mrc-ide/individual")
 
 ## Vignettes
 
-- [Get started](https://mrc-ide.github.io/helios/articles/helios.html)
+- [Get
+  started](https://petal-code.github.io/helios/articles/helios.html)
   gives an introduction to use of the package
 - [Technical model
-  description](https://mrc-ide.github.io/helios/articles/model.html)
+  description](https://petal-code.github.io/helios/articles/model.html)
   gives a more detailed description of the model
 
 ## Working reports
 
 - **May 2024**: [Assessing far UVC interventions with an individual
   based infectious disease
-  model](https://mrc-ide.github.io/helios/articles/blueprint.html)
+  model](https://petal-code.github.io/helios/articles/blueprint.html)
   introduces the `helios` package and demonstrates its application in
   simulating installation of far UVC interventions and their impact on
   disease dynamics
 - **July 2024**: [Update to “assessing far UVC interventions with an
   individual based infectious disease
-  model”](https://mrc-ide.github.io/helios/articles/blueprint-july.html)
+  model”](https://petal-code.github.io/helios/articles/blueprint-july.html)
   describes two updates to our initial model
 - **September 2025**: [The Impact of Far UVC Interventions on the Burden
   of a Respiratory
-  Virus](https://mrc-ide.github.io/helios/articles/blueprint-final-report.html)
+  Virus](https://petal-code.github.io/helios/articles/blueprint-final-report.html)
 
 ### Static reports
 
@@ -76,6 +77,6 @@ knitr::opts_chunk$set(fig.path = paste0(report, "_files/figure-html/"))
 knitr::knit(paste0(report, ".Rmd"), output = file.path(out, paste0(report, ".Rmd")))
 ```
 
-Finally, add `<!-- Generated from mrc-ide/helios@<commit> -->` below the
-YAML header, check the output for printed local file paths, and link the
-article in `_pkgdown.yml`.
+Finally, add `<!-- Generated from petal-code/helios@<commit> -->` below
+the YAML header, check the output for printed local file paths, and link
+the article in `_pkgdown.yml`.

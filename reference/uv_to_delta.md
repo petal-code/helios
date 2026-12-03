@@ -37,12 +37,12 @@ Equivalent ACH contribution from UV-C (units: 1/hour).
 ## See also
 
 Other intervention:
-[`calculate_efficacy_from_ach()`](https://mrc-ide.github.io/helios/reference/calculate_efficacy_from_ach.md),
-[`delta_to_efficacy()`](https://mrc-ide.github.io/helios/reference/delta_to_efficacy.md),
-[`efficacy_to_delta()`](https://mrc-ide.github.io/helios/reference/efficacy_to_delta.md),
-[`generate_intervention_data()`](https://mrc-ide.github.io/helios/reference/generate_intervention_data.md),
-[`generate_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_intervention_switches.md),
-[`generate_joint_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_joint_intervention_switches.md),
-[`generate_setting_intervention_switches()`](https://mrc-ide.github.io/helios/reference/generate_setting_intervention_switches.md),
-[`make_intervention()`](https://mrc-ide.github.io/helios/reference/make_intervention.md),
-[`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md)
+[`calculate_efficacy_from_ach()`](https://petal-code.github.io/helios/reference/calculate_efficacy_from_ach.md),
+[`delta_to_efficacy()`](https://petal-code.github.io/helios/reference/delta_to_efficacy.md),
+[`efficacy_to_delta()`](https://petal-code.github.io/helios/reference/efficacy_to_delta.md),
+[`generate_intervention_data()`](https://petal-code.github.io/helios/reference/generate_intervention_data.md),
+[`generate_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_intervention_switches.md),
+[`generate_joint_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_joint_intervention_switches.md),
+[`generate_setting_intervention_switches()`](https://petal-code.github.io/helios/reference/generate_setting_intervention_switches.md),
+[`make_intervention()`](https://petal-code.github.io/helios/reference/make_intervention.md),
+[`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md)

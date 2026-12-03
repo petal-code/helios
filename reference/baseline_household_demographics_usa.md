@@ -20,4 +20,4 @@ An object of class `tbl_df` (inherits from `tbl`, `data.frame`) with
 ## See also
 
 Other data:
-[`schools_usa`](https://mrc-ide.github.io/helios/reference/schools_usa.md)
+[`schools_usa`](https://petal-code.github.io/helios/reference/schools_usa.md)

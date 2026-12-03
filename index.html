@@ -57,7 +57,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/mrc-ide/helios/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/petal-code/helios/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -79,7 +79,7 @@
 </h2>
 <p>You can install the development version of <code>helios</code> from GitHub using:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"mrc-ide/helios"</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"petal-code/helios"</span><span class="op">)</span></span></code></pre></div>
 <p><code>helios</code> depends on the development version of the <code>individual</code> package (version 0.1.18 or later), which <code>install_github()</code> installs automatically. To install it separately, use:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"mrc-ide/individual"</span><span class="op">)</span></span></code></pre></div>
@@ -89,9 +89,9 @@
 </h2>
 <ul>
 <li>
-<a href="https://mrc-ide.github.io/helios/articles/helios.html">Get started</a> gives an introduction to use of the package</li>
+<a href="https://petal-code.github.io/helios/articles/helios.html">Get started</a> gives an introduction to use of the package</li>
 <li>
-<a href="https://mrc-ide.github.io/helios/articles/model.html">Technical model description</a> gives a more detailed description of the model</li>
+<a href="https://petal-code.github.io/helios/articles/model.html">Technical model description</a> gives a more detailed description of the model</li>
 </ul>
 </div>
 <div class="section level2">
@@ -99,11 +99,11 @@
 </h2>
 <ul>
 <li>
-<strong>May 2024</strong>: <a href="https://mrc-ide.github.io/helios/articles/blueprint.html">Assessing far UVC interventions with an individual based infectious disease model</a> introduces the <code>helios</code> package and demonstrates its application in simulating installation of far UVC interventions and their impact on disease dynamics</li>
+<strong>May 2024</strong>: <a href="https://petal-code.github.io/helios/articles/blueprint.html">Assessing far UVC interventions with an individual based infectious disease model</a> introduces the <code>helios</code> package and demonstrates its application in simulating installation of far UVC interventions and their impact on disease dynamics</li>
 <li>
-<strong>July 2024</strong>: <a href="https://mrc-ide.github.io/helios/articles/blueprint-july.html">Update to “assessing far UVC interventions with an individual based infectious disease model”</a> describes two updates to our initial model</li>
+<strong>July 2024</strong>: <a href="https://petal-code.github.io/helios/articles/blueprint-july.html">Update to “assessing far UVC interventions with an individual based infectious disease model”</a> describes two updates to our initial model</li>
 <li>
-<strong>September 2025</strong>: <a href="https://mrc-ide.github.io/helios/articles/blueprint-final-report.html">The Impact of Far UVC Interventions on the Burden of a Respiratory Virus</a>
+<strong>September 2025</strong>: <a href="https://petal-code.github.io/helios/articles/blueprint-final-report.html">The Impact of Far UVC Interventions on the Burden of a Respiratory Virus</a>
 </li>
 </ul>
 <div class="section level3">
@@ -121,14 +121,14 @@
 <span><span class="op">)</span></span>
 <span><span class="fu">knitr</span><span class="fu">::</span><span class="va"><a href="https://rdrr.io/pkg/knitr/man/opts_chunk.html" class="external-link">opts_chunk</a></span><span class="op">$</span><span class="fu">set</span><span class="op">(</span>fig.path <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">report</span>, <span class="st">"_files/figure-html/"</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/knit.html" class="external-link">knit</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">report</span>, <span class="st">".Rmd"</span><span class="op">)</span>, output <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">out</span>, <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">report</span>, <span class="st">".Rmd"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<p>Finally, add <code>&lt;!-- Generated from mrc-ide/helios@&lt;commit&gt; --&gt;</code> below the YAML header, check the output for printed local file paths, and link the article in <code>_pkgdown.yml</code>.</p>
+<p>Finally, add <code>&lt;!-- Generated from petal-code/helios@&lt;commit&gt; --&gt;</code> below the YAML header, check the output for printed local file paths, and link the article in <code>_pkgdown.yml</code>.</p>
 </div>
 </div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">
-<li><a href="https://github.com/mrc-ide/helios/" class="external-link">Browse source code</a></li>
+<li><a href="https://github.com/petal-code/helios/" class="external-link">Browse source code</a></li>
 </ul>
 </div>
 
@@ -161,7 +161,7 @@
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
 <li><a href="https://www.repostatus.org/#wip" class="external-link"><img src="https://www.repostatus.org/badges/latest/wip.svg" alt="Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public."></a></li>
-<li><a href="https://github.com/mrc-ide/helios/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/mrc-ide/helios/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://github.com/petal-code/helios/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/petal-code/helios/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
 </ul>
 </div>
 

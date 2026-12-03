@@ -20,4 +20,4 @@ rows and 7 columns.
 ## See also
 
 Other data:
-[`baseline_household_demographics_usa`](https://mrc-ide.github.io/helios/reference/baseline_household_demographics_usa.md)
+[`baseline_household_demographics_usa`](https://petal-code.github.io/helios/reference/baseline_household_demographics_usa.md)

@@ -2,7 +2,7 @@
 
 Households are sampled with replacement from a reference dataset. This
 is known as bootstrapping. The dataset used is
-[`baseline_household_demographics_usa`](https://mrc-ide.github.io/helios/reference/baseline_household_demographics_usa.md).
+[`baseline_household_demographics_usa`](https://petal-code.github.io/helios/reference/baseline_household_demographics_usa.md).
 This function generates both the household and age class assignments
 together.
 
@@ -21,9 +21,9 @@ generate_initial_households(parameters_list)
 ## See also
 
 Other variables:
-[`create_variables()`](https://mrc-ide.github.io/helios/reference/create_variables.md),
-[`generate_initial_disease_states()`](https://mrc-ide.github.io/helios/reference/generate_initial_disease_states.md),
-[`generate_initial_leisure()`](https://mrc-ide.github.io/helios/reference/generate_initial_leisure.md),
-[`generate_initial_schools()`](https://mrc-ide.github.io/helios/reference/generate_initial_schools.md),
-[`generate_initial_workplaces()`](https://mrc-ide.github.io/helios/reference/generate_initial_workplaces.md),
-[`generate_population_data()`](https://mrc-ide.github.io/helios/reference/generate_population_data.md)
+[`create_variables()`](https://petal-code.github.io/helios/reference/create_variables.md),
+[`generate_initial_disease_states()`](https://petal-code.github.io/helios/reference/generate_initial_disease_states.md),
+[`generate_initial_leisure()`](https://petal-code.github.io/helios/reference/generate_initial_leisure.md),
+[`generate_initial_schools()`](https://petal-code.github.io/helios/reference/generate_initial_schools.md),
+[`generate_initial_workplaces()`](https://petal-code.github.io/helios/reference/generate_initial_workplaces.md),
+[`generate_population_data()`](https://petal-code.github.io/helios/reference/generate_population_data.md)

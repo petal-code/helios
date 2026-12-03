@@ -3,9 +3,9 @@
 This function creates a named list of model parameters which are to be
 used in the model. For example, the output of `get_parameters()`
 provides input to functions such as
-[`create_variables()`](https://mrc-ide.github.io/helios/reference/create_variables.md)
+[`create_variables()`](https://petal-code.github.io/helios/reference/create_variables.md)
 and
-[`create_events()`](https://mrc-ide.github.io/helios/reference/create_events.md).
+[`create_events()`](https://petal-code.github.io/helios/reference/create_events.md).
 
 ## Usage
 
@@ -35,9 +35,9 @@ get_parameters(overrides = list(), archetype = "none")
   - `seed`: a seed to run the simulation with. It seeds both R's
     generator and dqrng's (used for the daily leisure draw). With
     `NULL`,
-    [`run_simulation()`](https://mrc-ide.github.io/helios/reference/run_simulation.md)
+    [`run_simulation()`](https://petal-code.github.io/helios/reference/run_simulation.md)
     draws a seed and saves it in the returned state, and
-    [`generate_population_data()`](https://mrc-ide.github.io/helios/reference/generate_population_data.md)
+    [`generate_population_data()`](https://petal-code.github.io/helios/reference/generate_population_data.md)
     draws one and saves it in the population
 
   - `workplace_prop_max`: maximum size of a workplace as a proportion of
@@ -126,7 +126,7 @@ get_parameters(overrides = list(), archetype = "none")
 
   - `setting_specific_ach_workplace`: boolean switch set to TRUE if
     setting-specific ACH parameterised in the workplace setting using
-    [`set_setting_specific_ach()`](https://mrc-ide.github.io/helios/reference/set_setting_specific_ach.md);
+    [`set_setting_specific_ach()`](https://petal-code.github.io/helios/reference/set_setting_specific_ach.md);
     default = FALSE
 
   - `setting_specific_ach_workplace_mean`: The mean of the truncated
@@ -139,7 +139,7 @@ get_parameters(overrides = list(), archetype = "none")
 
   - `setting_specific_ach_school`: boolean switch set to TRUE if
     setting-specific ACH parameterised in the school setting using
-    [`set_setting_specific_ach()`](https://mrc-ide.github.io/helios/reference/set_setting_specific_ach.md);
+    [`set_setting_specific_ach()`](https://petal-code.github.io/helios/reference/set_setting_specific_ach.md);
     default = FALSE
 
   - `setting_specific_ach_school_mean`: The mean of the truncated normal
@@ -152,7 +152,7 @@ get_parameters(overrides = list(), archetype = "none")
 
   - `setting_specific_ach_leisure`: boolean switch set to TRUE if
     setting-specific ACH parameterised in the leisure setting using
-    [`set_setting_specific_ach()`](https://mrc-ide.github.io/helios/reference/set_setting_specific_ach.md);
+    [`set_setting_specific_ach()`](https://petal-code.github.io/helios/reference/set_setting_specific_ach.md);
     default = FALSE
 
   - `setting_specific_ach_leisure_mean`: The mean of the truncated
@@ -165,7 +165,7 @@ get_parameters(overrides = list(), archetype = "none")
 
   - `setting_specific_ach_household`: boolean switch set to TRUE if
     setting-specific ACH parameterised in the household setting using
-    [`set_setting_specific_ach()`](https://mrc-ide.github.io/helios/reference/set_setting_specific_ach.md);
+    [`set_setting_specific_ach()`](https://petal-code.github.io/helios/reference/set_setting_specific_ach.md);
     default = FALSE
 
   - `setting_specific_ach_household_mean`: The mean of the truncated
@@ -180,12 +180,12 @@ get_parameters(overrides = list(), archetype = "none")
   `setting_specific_ach_<setting>` is FALSE. If
   `setting_specific_ach_<setting>` is FALSE and `default_ach_<setting>`
   is NULL,
-  [`generate_setting_specific_ach()`](https://mrc-ide.github.io/helios/reference/generate_setting_specific_ach.md)
+  [`generate_setting_specific_ach()`](https://petal-code.github.io/helios/reference/generate_setting_specific_ach.md)
   errors rather than assuming a baseline):
 
   - `default_ach_workplace`: uniform ACH assigned to every workplace
     location when `setting_specific_ach_workplace` is FALSE. Set via
-    [`set_default_ach()`](https://mrc-ide.github.io/helios/reference/set_default_ach.md).
+    [`set_default_ach()`](https://petal-code.github.io/helios/reference/set_default_ach.md).
     Default = 3.1.
 
   - `default_ach_school`: uniform ACH assigned to every school location
@@ -219,13 +219,13 @@ get_parameters(overrides = list(), archetype = "none")
     height)
 
   Wells-Riley Parameters (used by
-  [`convert_ach_to_riskiness()`](https://mrc-ide.github.io/helios/reference/convert_ach_to_riskiness.md)
+  [`convert_ach_to_riskiness()`](https://petal-code.github.io/helios/reference/convert_ach_to_riskiness.md)
   to derive per-location riskiness from ACH, and by
-  [`calculate_efficacy_from_ach()`](https://mrc-ide.github.io/helios/reference/calculate_efficacy_from_ach.md)
+  [`calculate_efficacy_from_ach()`](https://petal-code.github.io/helios/reference/calculate_efficacy_from_ach.md)
   to derive per-location intervention efficacy from ACH and the
   intervention delta - the extra equivalent ACH an intervention adds to
   covered locations, see
-  [`make_intervention()`](https://mrc-ide.github.io/helios/reference/make_intervention.md)):
+  [`make_intervention()`](https://petal-code.github.io/helios/reference/make_intervention.md)):
 
   - `wells_riley_emission_rate`: rate at which an infectious individual
     emits airborne infectious units (denoted pi); units = FFU
@@ -256,7 +256,7 @@ get_parameters(overrides = list(), archetype = "none")
   as scenario D lowers it considerably (0.23 in schools).
 
   Intervention Parameters (populated by
-  [`set_intervention_ach()`](https://mrc-ide.github.io/helios/reference/set_intervention_ach.md);
+  [`set_intervention_ach()`](https://petal-code.github.io/helios/reference/set_intervention_ach.md);
   users do not normally set these directly. One block per scope, where
   `<s>` is one of `joint`, `workplace`, `school`, `leisure` or
   `household`):
@@ -266,7 +266,7 @@ get_parameters(overrides = list(), archetype = "none")
 
   - `intervention_<s>_list`: list of intervention objects (each as
     returned by
-    [`make_intervention()`](https://mrc-ide.github.io/helios/reference/make_intervention.md))
+    [`make_intervention()`](https://petal-code.github.io/helios/reference/make_intervention.md))
     deployed in scope ~~. Currently single-intervention only — list
     always has length 1 when active. Default = NULL~~
 

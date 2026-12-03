@@ -1,7 +1,7 @@
 # Run a single simulation replicate at a fixed beta_community value
 
 Helper for
-[`run_beta_sweep()`](https://mrc-ide.github.io/helios/reference/run_beta_sweep.md).
+[`run_beta_sweep()`](https://petal-code.github.io/helios/reference/run_beta_sweep.md).
 Builds the parameter list for one replicate and returns its final attack
 rate.
 
@@ -66,9 +66,9 @@ resolved.
 ## See also
 
 Other calibration:
-[`generate_beta_sweep_plot()`](https://mrc-ide.github.io/helios/reference/generate_beta_sweep_plot.md),
-[`generate_time_varying_beta_vectors()`](https://mrc-ide.github.io/helios/reference/generate_time_varying_beta_vectors.md),
-[`get_R0_from_attack_rate()`](https://mrc-ide.github.io/helios/reference/get_R0_from_attack_rate.md),
-[`get_beta_from_R0_finalsize()`](https://mrc-ide.github.io/helios/reference/get_beta_from_R0_finalsize.md),
-[`get_sweep_result_from_source()`](https://mrc-ide.github.io/helios/reference/get_sweep_result_from_source.md),
-[`run_beta_sweep()`](https://mrc-ide.github.io/helios/reference/run_beta_sweep.md)
+[`generate_beta_sweep_plot()`](https://petal-code.github.io/helios/reference/generate_beta_sweep_plot.md),
+[`generate_time_varying_beta_vectors()`](https://petal-code.github.io/helios/reference/generate_time_varying_beta_vectors.md),
+[`get_R0_from_attack_rate()`](https://petal-code.github.io/helios/reference/get_R0_from_attack_rate.md),
+[`get_beta_from_R0_finalsize()`](https://petal-code.github.io/helios/reference/get_beta_from_R0_finalsize.md),
+[`get_sweep_result_from_source()`](https://petal-code.github.io/helios/reference/get_sweep_result_from_source.md),
+[`run_beta_sweep()`](https://petal-code.github.io/helios/reference/run_beta_sweep.md)

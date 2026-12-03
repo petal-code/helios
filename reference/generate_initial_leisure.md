@@ -19,14 +19,14 @@ generate_initial_leisure(parameters_list, leisure_setting_sizes)
 - leisure_setting_sizes:
 
   The sizes of the leisure settings as sampled using
-  [`sample_negbinom()`](https://mrc-ide.github.io/helios/reference/sample_negbinom.md)
+  [`sample_negbinom()`](https://petal-code.github.io/helios/reference/sample_negbinom.md)
 
 ## See also
 
 Other variables:
-[`create_variables()`](https://mrc-ide.github.io/helios/reference/create_variables.md),
-[`generate_initial_disease_states()`](https://mrc-ide.github.io/helios/reference/generate_initial_disease_states.md),
-[`generate_initial_households()`](https://mrc-ide.github.io/helios/reference/generate_initial_households.md),
-[`generate_initial_schools()`](https://mrc-ide.github.io/helios/reference/generate_initial_schools.md),
-[`generate_initial_workplaces()`](https://mrc-ide.github.io/helios/reference/generate_initial_workplaces.md),
-[`generate_population_data()`](https://mrc-ide.github.io/helios/reference/generate_population_data.md)
+[`create_variables()`](https://petal-code.github.io/helios/reference/create_variables.md),
+[`generate_initial_disease_states()`](https://petal-code.github.io/helios/reference/generate_initial_disease_states.md),
+[`generate_initial_households()`](https://petal-code.github.io/helios/reference/generate_initial_households.md),
+[`generate_initial_schools()`](https://petal-code.github.io/helios/reference/generate_initial_schools.md),
+[`generate_initial_workplaces()`](https://petal-code.github.io/helios/reference/generate_initial_workplaces.md),
+[`generate_population_data()`](https://petal-code.github.io/helios/reference/generate_population_data.md)
